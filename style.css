@@ -51,15 +51,8 @@ footer { border-top: var(--rule); padding: 28px 0; font-size: .85rem; }
 
 #cases { border-top: 2px solid var(--ink); padding-bottom: 5rem; }
 .cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
-.case { display: flex; flex-direction: column; padding: 1.5rem; background: #edf0e7; border-top: 3px solid var(--ink); }
-.case:hover { background: #e3eadf; border-color: var(--accent); text-decoration: none; }
+.case { padding: 1.5rem; background: #edf0e7; border-top: 3px solid var(--ink); }
 .case h3 { line-height: 1.5; margin: 1rem 0; text-wrap: balance; }
-.case strong { margin-top: auto; padding-top: 1.5rem; font-size: .9rem; }
-.story { max-width: 40rem; margin: 2rem auto 5rem; }
-.story .label { margin-top: 3rem; }
-.story h1 { font: bold clamp(1.8rem, 4vw, 2.65rem)/1.45 sans-serif; letter-spacing: 0; text-wrap: balance; margin: 1rem 0; }
-.story h2 { display: block; font-size: 1.25rem; margin-top: 2rem; border-top: var(--rule); padding: 1.5rem 0 .5rem; }
-.story .cta { margin-top: 3rem; }
 @media (max-width: 1020px) {
   .cases { grid-template-columns: 1fr; }
   #cases h2 { flex-wrap: wrap; gap: .5rem; }
