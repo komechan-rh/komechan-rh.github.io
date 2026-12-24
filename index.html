@@ -1,14 +1,132 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="komechan（こめちゃん）のポートフォリオ。React・TypeScriptを中心とした開発、プロダクトマネジメント、プロダーツ選手としての活動を紹介します。">
+  <title>komechan | Webエンジニア・プロダーツ選手</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
-  <p>test portfolio site</p>
+  <header>
+    <a class="brand" href="./index.html" aria-label="komechan ホーム">komechan<span>.</span></a>
+    <nav aria-label="メイン">
+      <a href="#work">実績</a>
+      <a href="#darts">ダーツ</a>
+      <a href="https://github.com/komechan-rh">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="label">Engineer &amp; Darts Player</p>
+        <h1 id="name">komechan<span>.</span></h1>
+        <p class="name">こめちゃん　／　橋本 龍之介</p>
+        <p class="bio">React と TypeScript を軸に、設計から運用まで手がけるフリーランスのフルスタックエンジニアです。プロダクトマネージャーを経て、現在はプロダーツ選手としても活動しています。</p>
+        <a class="cta" href="#work">実績を見る <b aria-hidden="true">↓</b></a>
+      </div>
+      <svg viewBox="0 0 500 500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1" fill="#aabaad"/>
+          </pattern>
+          <path id="slice" d="M0 0 L-28.16 -177.78 A180 180 0 0 1 28.16 -177.78Z"/>
+          <g id="pair">
+            <use href="#slice"/>
+            <use href="#slice" transform="rotate(180)"/>
+          </g>
+        </defs>
+        <rect x="12" y="21" width="470" height="460" fill="url(#dots)"/>
+        <g transform="translate(224 277)" fill="currentColor">
+          <circle r="211" fill="#f9f7ee" stroke="currentColor"/>
+          <circle r="197" fill="none" stroke="currentColor" stroke-width="11" stroke-dasharray="1 9.315"/>
+          <use href="#pair"/>
+          <use href="#pair" transform="rotate(36)"/>
+          <use href="#pair" transform="rotate(72)"/>
+          <use href="#pair" transform="rotate(108)"/>
+          <use href="#pair" transform="rotate(144)"/>
+          <g stroke-width="12" fill="none" stroke="#86b9a2">
+            <circle r="174"/>
+            <circle r="106"/>
+            <g stroke="#ff602e" transform="rotate(-99)">
+              <circle r="174" stroke-dasharray="54.664 54.664"/>
+              <circle r="106" stroke-dasharray="33.301 33.301"/>
+            </g>
+          </g>
+          <circle r="28" fill="#86b9a2"/>
+          <circle r="14" fill="#ff602e"/>
+          <g transform="rotate(-46)" stroke="#153b35" stroke-linejoin="round">
+            <path d="M0 0L65 -5V5Z" fill="#fff"/>
+            <path d="M54 0L76 -12H161L177 -5H257V5H177L161 12H76Z" fill="#f9f7ee" stroke-width="3"/>
+            <path d="M84 0H158" stroke-width="22" stroke-dasharray="4 4"/>
+            <path d="M218 0L266 -50H337L313 0L337 50H266Z" fill="#ff602e" stroke-width="3"/>
+            <path d="M218 0L313 -9L345 0L313 9Z" fill="#153b35"/>
+            <path d="M185 -28H232M178 -39H212M238 62H283" stroke-width="3" stroke="#ff602e"/>
+          </g>
+        </g>
+      </svg>
+    </section>
+    <section id="work">
+      <h2>主な実績 <small>Selected work</small></h2>
+      <article>
+        <h3>フロントエンドの設計と技術選定</h3>
+        <p>技術選定から画面やコンポーネントの設計・実装までを担当し、コーディング規約の策定や社内向け React テンプレートの作成・配布も行いました。運用中のサービスでは、描画性能の改善や開発言語・ライブラリの継続的な更新に取り組みました。</p>
+      </article>
+      <article>
+        <h3>開発体制づくりと事業推進</h3>
+        <p>小規模なベンチャー企業で、プロダクトマネージャー（PdM）として事業に必要な開発体制を検討しました。Bizチームとともに、事業の目標に向けて何を開発するかを話し合い、プロダクト開発を進めました。</p>
+      </article>
+      <article>
+        <h3>新規サービスの立ち上げ</h3>
+        <p>2つのサービスをゼロから立ち上げました。一方では企画から開発、リリースまでの全工程を一人で担当しました。もう一方では、ビジネスサイドやユーザーと対話を重ねながら開発チームを組織し、チームでサービスを立ち上げました。</p>
+      </article>
+    </section>
+    <section id="cases">
+      <h2>サービス別の実績 <small>Projects</small></h2>
+      <div class="cases">
+        <div class="case">
+          <small>PdM・開発リーダー</small>
+          <h3>法人向け情報共有サービス</h3>
+          <p>顧客の声を開発計画に反映し、チームの開発を主導しました。生成AIを使い、手作業だった企業データベースの作成を自動化しました。</p>
+        </div>
+        <div class="case">
+          <small>PdM・フルスタックエンジニア</small>
+          <h3>マッチングサービス</h3>
+          <p>問い合わせ対応から機能開発まで担当。事業チームと利用状況を可視化し、ユーザーの声とデータの両方をもとに開発の優先順位を決めました。</p>
+        </div>
+        <div class="case">
+          <small>リードエンジニア</small>
+          <h3>案件管理システム</h3>
+          <p>一人目のエンジニアとして利用者への聞き取りから設計・実装、リリースまで担当。開発・テスト・本番の環境を統一し、環境差による不具合を解消しました。</p>
+        </div>
+        <div class="case">
+          <small>フルスタックエンジニア</small>
+          <h3>法人向けWebアプリ</h3>
+          <p>詳細検索の設計からAPIの改修、入力フォームの共通化まで担当。画面の見た目を変えずに、フォームごとに異なっていた入力チェックを統一しました。</p>
+        </div>
+        <div class="case">
+          <small>フロントエンドエンジニア</small>
+          <h3>問い合わせ対応支援サービス</h3>
+          <p>社内にReact経験者がいない中、技術選定から画面の設計・実装まで担当。開発環境をテンプレートにまとめ、ほかのプロジェクトでも再利用できるようにしました。</p>
+        </div>
+        <div class="case">
+          <small>フロントエンドエンジニア</small>
+          <h3>既存Webサービスの刷新</h3>
+          <p>システムの再構築に伴い、画面を一から設計しました。機能開発とあわせて単体テストとE2Eテストを実装し、個々の処理から一連の画面操作まで自動で検証できるようにしました。</p>
+        </div>
+      </div>
+    </section>
+    <section id="darts">
+      <h2>競技活動 <small>Pro darts</small></h2>
+      <article>
+        <h3>PERFECT プロダーツ選手</h3>
+        <p>2026年10月にプロテストに合格し、同月の横浜大会でデビューしました。大会への出場を続けながら、ダーツを通じて人とつながる楽しさを伝えていきたいと考えています。</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <span>© komechan</span>
+    <a href="https://github.com/komechan-rh">GitHub ↗</a>
+  </footer>
 </body>
-
 </html>
