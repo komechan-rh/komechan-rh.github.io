@@ -1,14 +1,97 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="橋本 龍之介のポートフォリオ。React・TypeScriptを中心とした開発、プロダクトマネジメント、プロダーツ選手としての活動を紹介します。">
+  <title>橋本 龍之介 | Ryunosuke Hashimoto</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
-
 <body>
-  <p>test portfolio site</p>
+  <header>
+    <a class="brand" href="./" aria-label="橋本 龍之介 ホーム">RH<span>.</span></a>
+    <nav aria-label="メイン">
+      <a href="#work">実績</a>
+      <a href="#darts">ダーツ</a>
+      <a href="https://github.com/komechan-rh">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p class="label">Engineer &amp; Darts Player</p>
+        <h1 id="name" lang="en">Ryunosuke<br>Hashimoto<span>.</span></h1>
+        <p class="name">橋本 龍之介</p>
+        <p class="bio">React と TypeScript を軸に、設計から運用まで手がけるフリーランスのフルスタックエンジニアです。プロダクトマネージャーを経て、現在はプロダーツ選手としても活動しています。</p>
+        <a class="cta" href="#work">実績を見る <b aria-hidden="true">↓</b></a>
+      </div>
+      <svg viewBox="0 0 500 500" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1" fill="#aabaad"/>
+          </pattern>
+          <path id="slice" d="M0 0 L-28.16 -177.78 A180 180 0 0 1 28.16 -177.78Z"/>
+          <g id="pair">
+            <use href="#slice"/>
+            <use href="#slice" transform="rotate(180)"/>
+          </g>
+        </defs>
+        <rect x="12" y="21" width="470" height="460" fill="url(#dots)"/>
+        <g transform="translate(224 277)" fill="currentColor">
+          <circle r="211" fill="#f9f7ee" stroke="currentColor"/>
+          <circle r="197" fill="none" stroke="currentColor" stroke-width="11" stroke-dasharray="1 9.315"/>
+          <use href="#pair"/>
+          <use href="#pair" transform="rotate(36)"/>
+          <use href="#pair" transform="rotate(72)"/>
+          <use href="#pair" transform="rotate(108)"/>
+          <use href="#pair" transform="rotate(144)"/>
+          <g stroke-width="12" fill="none" stroke="#86b9a2">
+            <circle r="174"/>
+            <circle r="106"/>
+            <g stroke="#ff602e" transform="rotate(-99)">
+              <circle r="174" stroke-dasharray="54.664 54.664"/>
+              <circle r="106" stroke-dasharray="33.301 33.301"/>
+            </g>
+          </g>
+          <circle r="28" fill="#86b9a2"/>
+          <circle r="14" fill="#ff602e"/>
+          <g transform="rotate(-46)" stroke="#153b35" stroke-linejoin="round">
+            <path d="M0 0L65 -5V5Z" fill="#fff"/>
+            <path d="M54 0L76 -12H161L177 -5H257V5H177L161 12H76Z" fill="#f9f7ee" stroke-width="3"/>
+            <path d="M84 0H158" stroke-width="22" stroke-dasharray="4 4"/>
+            <path d="M218 0L266 -50H337L313 0L337 50H266Z" fill="#ff602e" stroke-width="3"/>
+            <path d="M218 0L313 -9L345 0L313 9Z" fill="#153b35"/>
+            <path d="M185 -28H232M178 -39H212M238 62H283" stroke-width="3" stroke="#ff602e"/>
+          </g>
+        </g>
+      </svg>
+    </section>
+    <section id="work">
+      <h2>主な実績 <small>Selected work</small></h2>
+      <article>
+        <h3>フロントエンドの刷新</h3>
+        <p>既存のサービスで Gatsby と MUI のメジャーバージョン移行を担当。React のコンポーネント設計を見直し、レンダリングの最適化にも取り組みました。</p>
+      </article>
+      <article>
+        <h3>開発チームの基盤づくり</h3>
+        <p>社内向けの React テンプレートを作成し、プライベートレジストリで配布。新しいプロジェクトを共通の構成で始められるよう、コーディング規約も整備しました。</p>
+      </article>
+      <article>
+        <h3>プロダクトの立ち上げ</h3>
+        <p>2023年から2025年までの3年間、プロダクトマネージャーを経験。新規プロダクトの立ち上げから技術選定、リリース後の運用改善まで携わりました。</p>
+      </article>
+    </section>
+    <section id="darts">
+      <h2>競技活動 <small>Pro darts</small></h2>
+      <article>
+        <h3>PERFECT プロダーツ選手</h3>
+        <p>2026年10月にプロテストに合格し、同月の横浜大会でデビューしました。大会への出場を続けながら、ダーツを通じて人とつながる楽しさを伝えていきたいと考えています。</p>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <span>© Ryunosuke Hashimoto</span>
+    <a href="https://github.com/komechan-rh">GitHub ↗</a>
+  </footer>
 </body>
-
 </html>
