@@ -57,3 +57,10 @@ footer { border-top: var(--rule); padding: 28px 0; font-size: .85rem; }
   .cases { grid-template-columns: 1fr; }
   #cases h2 { flex-wrap: wrap; gap: .5rem; }
 }
+
+nav a { display: inline-flex; align-items: center; min-height: 44px; }
+header, footer, nav { flex-wrap: wrap; }
+@media (max-width: 440px) {
+  header { flex-direction: column; align-items: flex-start; padding-bottom: 6px; }
+  header nav { width: 100%; }
+}
